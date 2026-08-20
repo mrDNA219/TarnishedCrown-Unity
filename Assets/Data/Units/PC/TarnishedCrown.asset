@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc8faffc401c32647a21b3dd95659663, type: 3}
+  m_Name: TarnishedCrown
+  m_EditorClassIdentifier: Assembly-CSharp::UnitData
+  unitName: Tarnished
+  prefab: {fileID: 2610440913998670403, guid: f169ca90dc56d8843bb5168748e9db87, type: 3}
+  unitType: 0
+  maxHp: 95
+  attack: 21
+  defense: 21
+  speed: 5
+  luck: 3
+  magicPower: 15
+  magicResist: 15
+  moveRange: 4
+  maxActionPoints: 2
+  threatValue: 0
+  xpReward: 0
+  growth:
+    hpPerLevel: 12
+    attackPerLevel: 3
+    defensePerLevel: 3
+    speedPerLevel: 1
+    luckPerLevel: 1
+    magicPowerPerLevel: 3
+    magicResistPerLevel: 3
+  weapon: {fileID: 11400000, guid: 5a4fc66b333d087448e2ae5c8d89e2c1, type: 2}
+  instinctives:
+  - {fileID: 11400000, guid: 2b3e0f82f8c14217875a81e8b91b8280, type: 2}
+  - {fileID: 11400000, guid: 6a3478785157a2746b005438c0a5438a, type: 2}
+  aiProfile: {fileID: 0}
+  somaticTree:
+  - {fileID: 11400000, guid: 1a56b937f3cfe9840b18ba4468c53ccf, type: 2}
+  somaticTreeBackground: {fileID: 21300000, guid: 65a6cf831e8bf524bb66564477dc0167, type: 3}

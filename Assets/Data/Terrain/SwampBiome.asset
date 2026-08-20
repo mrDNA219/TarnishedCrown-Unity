@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fded4ed604f71ed4196d20efc88d3fe6, type: 3}
+  m_Name: SwampBiome
+  m_EditorClassIdentifier: Assembly-CSharp::BiomeData
+  minHeight: 0
+  maxHeight: 8
+  heightStep: 0.5
+  noiseScale: 0.5
+  useFocalPoint: 1
+  focalPoint: {x: 1, y: 1}
+  focalSlopeStrength: 0.5
+  riseTowardFocal: 1
+  tileRules:
+  - maxNormalizedHeight: 0.4
+    tileType: 7
+    isWalkable: 1
+  - maxNormalizedHeight: 0.6
+    tileType: 8
+    isWalkable: 1
+  - maxNormalizedHeight: 1
+    tileType: 6
+    isWalkable: 1
+  tileVisuals:
+  - tileType: 7
+    prefab: {fileID: 1981116451921162852, guid: 836f2acc1e424404cbd6d6f371032634, type: 3}
+    material: {fileID: 2100000, guid: 429141f01363396488e9d85a78cde675, type: 2}
+  - tileType: 8
+    prefab: {fileID: 1981116451921162852, guid: a51cf2ee599f6234285236fd2c9706c6, type: 3}
+    material: {fileID: 2100000, guid: 693b8b212a29ba049a923f9ab006a6e1, type: 2}
+  - tileType: 6
+    prefab: {fileID: 1981116451921162852, guid: afbe8fa61724b7542a6799dc94b9b2db, type: 3}
+    material: {fileID: 2100000, guid: fbbdf59606e350c428cb2fe889fc62cb, type: 2}
+  environmentProfile: {fileID: 11400000, guid: d0013bcc469d5374c8d852f2f74e70a5, type: 2}

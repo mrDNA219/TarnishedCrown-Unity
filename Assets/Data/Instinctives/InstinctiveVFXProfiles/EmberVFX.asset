@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5dca49cdbdac294d9ec0c4506ebe882, type: 3}
+  m_Name: EmberVFX
+  m_EditorClassIdentifier: Assembly-CSharp::SpellVfxProfile
+  modules:
+  - prefab: {fileID: 3048730533410812454, guid: f5d9b1856ea4d7347bffc198613f4434, type: 3}
+    startDelay: 0
+    targetMode: 0
+    gatesResolve: 0
+    fromHeight: 1
+  - prefab: {fileID: 3221281373954580148, guid: b91cfddfab88698439160b320400b25d, type: 3}
+    startDelay: 0.9
+    targetMode: 4
+    gatesResolve: 0
+    fromHeight: 5
+  - prefab: {fileID: 3048730533410812454, guid: d983aaf70de70fa429d6f4a61504d1c2, type: 3}
+    startDelay: 1.5
+    targetMode: 2
+    gatesResolve: 1
+    fromHeight: 1
+  hasTintOverride: 0
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  shakeIntensityOverride: -1
+  shakeDurationOverride: -1
+  darkenAmount: 0.4
+  darkenFadeInDuration: 0.15
+  darkenFadeOutDuration: 0.4

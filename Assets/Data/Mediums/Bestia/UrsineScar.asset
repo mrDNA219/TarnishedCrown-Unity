@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b0ecf4708eb6074dba2f926c5e094e2, type: 3}
+  m_Name: UrsineScar
+  m_EditorClassIdentifier: Assembly-CSharp::MediumData
+  mediumId: 2
+  mediumName: Ursine Scar
+  description: 
+  icon: {fileID: 21300000, guid: 0ae2c103266d6cd48b7fc1e8bbf6b58a, type: 3}
+  compatibleHero: {fileID: 11400000, guid: e230a611c8fbb5d44a63350f27c21a6f, type: 2}
+  modifiers:
+  - stat: 0
+    amount: 10
+  instinctiveModifiers:
+  - stat: 1
+    amount: 1

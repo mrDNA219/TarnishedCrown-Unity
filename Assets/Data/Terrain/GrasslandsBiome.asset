@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fded4ed604f71ed4196d20efc88d3fe6, type: 3}
+  m_Name: GrasslandsBiome
+  m_EditorClassIdentifier: Assembly-CSharp::BiomeData
+  minHeight: 0
+  maxHeight: 10
+  heightStep: 0.5
+  noiseScale: 0.8
+  useFocalPoint: 1
+  focalPoint: {x: 1, y: 1}
+  focalSlopeStrength: 0.5
+  riseTowardFocal: 1
+  tileRules:
+  - maxNormalizedHeight: 0.25
+    tileType: 3
+    isWalkable: 1
+  - maxNormalizedHeight: 0.5
+    tileType: 0
+    isWalkable: 1
+  - maxNormalizedHeight: 0.8
+    tileType: 1
+    isWalkable: 1
+  - maxNormalizedHeight: 1
+    tileType: 2
+    isWalkable: 0
+  tileVisuals:
+  - tileType: 3
+    prefab: {fileID: 1981116451921162852, guid: aeb700891451f8f49a96a08fcf78d5b7, type: 3}
+    material: {fileID: 2100000, guid: e5b2b64d64cc6724a904c60e39300d18, type: 2}
+  - tileType: 0
+    prefab: {fileID: 2785522609268797580, guid: fff0ec942d3bba5468b00f73b17948bb, type: 3}
+    material: {fileID: 2100000, guid: 747e7d33812c687459b164251c3f3049, type: 2}
+  - tileType: 1
+    prefab: {fileID: 1981116451921162852, guid: df4071e0208ff544fab79fffd40d5603, type: 3}
+    material: {fileID: 2100000, guid: fc5ae7e23e77a364fa0f66fabffd131d, type: 2}
+  - tileType: 2
+    prefab: {fileID: 3571004778104052618, guid: 6981362c80cf3594c8ae33bd91d8d0fd, type: 3}
+    material: {fileID: 2100000, guid: 6de1130265153a64bb658b78f73c713e, type: 2}
+  environmentProfile: {fileID: 11400000, guid: 5b29c2521b01a9a4c8de79ad71d15bba, type: 2}

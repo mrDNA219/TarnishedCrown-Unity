@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc8faffc401c32647a21b3dd95659663, type: 3}
+  m_Name: Magician
+  m_EditorClassIdentifier: Assembly-CSharp::UnitData
+  unitName: Magician
+  prefab: {fileID: 2610440913998670403, guid: 0a121adbe5909f14d9af799bd4501f68, type: 3}
+  unitType: 0
+  maxHp: 65
+  attack: 9
+  defense: 9
+  speed: 6
+  luck: 4
+  magicPower: 30
+  magicResist: 12
+  moveRange: 4
+  maxActionPoints: 2
+  threatValue: 0
+  xpReward: 0
+  growth:
+    hpPerLevel: 6
+    attackPerLevel: 0
+    defensePerLevel: 1
+    speedPerLevel: 1
+    luckPerLevel: 1
+    magicPowerPerLevel: 6
+    magicResistPerLevel: 3
+  weapon: {fileID: 11400000, guid: f88d292f09cd51841b230b506cb5ccef, type: 2}
+  instinctives:
+  - {fileID: 11400000, guid: 1bd9501c864cfe94ab3dc20cefb1b20c, type: 2}
+  - {fileID: 11400000, guid: 6b848bfac236c4542a4bf9a547ae7597, type: 2}
+  aiProfile: {fileID: 0}
+  somaticTree:
+  - {fileID: 11400000, guid: e6fd9e3b175716944b0a7aabbe3da405, type: 2}
+  somaticTreeBackground: {fileID: 21300000, guid: ef56f19fda06c564dbd0790378f3e816, type: 3}

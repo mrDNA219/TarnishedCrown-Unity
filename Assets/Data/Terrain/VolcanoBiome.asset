@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fded4ed604f71ed4196d20efc88d3fe6, type: 3}
+  m_Name: VolcanoBiome
+  m_EditorClassIdentifier: Assembly-CSharp::BiomeData
+  minHeight: 2
+  maxHeight: 10
+  heightStep: 0.5
+  noiseScale: 0.5
+  useFocalPoint: 1
+  focalPoint: {x: 0, y: -0.5}
+  focalSlopeStrength: 0.6
+  riseTowardFocal: 1
+  tileRules:
+  - maxNormalizedHeight: 0.4
+    tileType: 5
+    isWalkable: 1
+  - maxNormalizedHeight: 0.6
+    tileType: 11
+    isWalkable: 1
+  - maxNormalizedHeight: 0.8
+    tileType: 12
+    isWalkable: 1
+  - maxNormalizedHeight: 1
+    tileType: 2
+    isWalkable: 1
+  tileVisuals:
+  - tileType: 5
+    prefab: {fileID: 1981116451921162852, guid: 2341fbe32860f564f8b2d538a172656b, type: 3}
+    material: {fileID: 2100000, guid: 78ded8f83bfdb814f80dc11121f1feb9, type: 2}
+  - tileType: 11
+    prefab: {fileID: 1981116451921162852, guid: 976373aba7e57d94c8aa42bfaebffe03, type: 3}
+    material: {fileID: 2100000, guid: 18e3fed53c1395943989299c08c2467b, type: 2}
+  - tileType: 12
+    prefab: {fileID: 1981116451921162852, guid: 1416bcfd22e02cd46b84413e1024cd79, type: 3}
+    material: {fileID: 2100000, guid: daaf2b417fb3d5e42a40ac772721fdc0, type: 2}
+  - tileType: 2
+    prefab: {fileID: 3571004778104052618, guid: 6981362c80cf3594c8ae33bd91d8d0fd, type: 3}
+    material: {fileID: 2100000, guid: 6de1130265153a64bb658b78f73c713e, type: 2}
+  environmentProfile: {fileID: 11400000, guid: 6059d260dfbae354682be780a9177ccd, type: 2}

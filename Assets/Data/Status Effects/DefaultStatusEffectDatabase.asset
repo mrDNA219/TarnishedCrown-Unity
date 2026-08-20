@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 805e0dee16bb16e45875f21a9d8ac89e, type: 3}
+  m_Name: DefaultStatusEffectDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::TileStatusEffectDatabase
+  allEffects:
+  - {fileID: 11400000, guid: f04178051c4cee848baf4a5e6f63b841, type: 2}
+  - {fileID: 11400000, guid: 6e70061231d76b0488ff18af449646d6, type: 2}
+  - {fileID: 11400000, guid: 0f3bab9128c8b8a42b8b8e8cfb133dee, type: 2}
+  - {fileID: 11400000, guid: 4816ed9554149924f91dcb21ac2a946d, type: 2}
+  - {fileID: 11400000, guid: 605799e8586bd6740983e5970a7e4982, type: 2}
+  - {fileID: 11400000, guid: eba8f7cee3deff345bc8771c4d99a953, type: 2}
+  - {fileID: 11400000, guid: 3373f7ff43d3d9147bdf21d1cf3ebd4a, type: 2}

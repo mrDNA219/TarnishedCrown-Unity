@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5dca49cdbdac294d9ec0c4506ebe882, type: 3}
+  m_Name: BlizzardVFX
+  m_EditorClassIdentifier: Assembly-CSharp::SpellVfxProfile
+  modules:
+  - prefab: {fileID: 3048730533410812454, guid: f5b8a413e0f96e545b60deb69087c787, type: 3}
+    startDelay: 0
+    targetMode: 0
+    gatesResolve: 0
+    fromHeight: 0
+  - prefab: {fileID: 3048730533410812454, guid: a71287682d2ea85488b28aae24727f47, type: 3}
+    startDelay: 1
+    targetMode: 2
+    gatesResolve: 0
+    fromHeight: 0
+  - prefab: {fileID: 3048730533410812454, guid: bddd121832209c342ac94b975b011243, type: 3}
+    startDelay: 2
+    targetMode: 2
+    gatesResolve: 1
+    fromHeight: 0
+  hasTintOverride: 0
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  shakeIntensityOverride: -1
+  shakeDurationOverride: -1
+  darkenAmount: 0.4
+  darkenFadeInDuration: 0.15
+  darkenFadeOutDuration: 0.4

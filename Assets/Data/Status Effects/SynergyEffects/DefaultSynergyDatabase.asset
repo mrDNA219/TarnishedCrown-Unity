@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 417ee2efee8f58e43a453129e0715c10, type: 3}
+  m_Name: DefaultSynergyDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::TileStatusSynergyDatabase
+  allSynergies:
+  - {fileID: 11400000, guid: 03f96150fc7eb5b44af7a54d7edf54dc, type: 2}
+  - {fileID: 11400000, guid: 0dc158133058c7d49a7f9ee0812c6415, type: 2}
+  - {fileID: 11400000, guid: 54dc30982a7a72a4ab4f1d253b98c056, type: 2}
+  - {fileID: 11400000, guid: a70db0f2e7984be47aae4ad19c28b8b2, type: 2}

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc8faffc401c32647a21b3dd95659663, type: 3}
+  m_Name: Largool
+  m_EditorClassIdentifier: Assembly-CSharp::UnitData
+  unitName: Largool
+  prefab: {fileID: 2610440913998670403, guid: cd48d902670398b43955a4238fc0a699, type: 3}
+  unitType: 1
+  maxHp: 240
+  attack: 16
+  defense: 30
+  speed: 4
+  luck: 2
+  magicPower: 0
+  magicResist: 10
+  moveRange: 6
+  maxActionPoints: 2
+  threatValue: 5
+  xpReward: 25
+  growth:
+    hpPerLevel: 0
+    attackPerLevel: 0
+    defensePerLevel: 0
+    speedPerLevel: 0
+    luckPerLevel: 0
+    magicPowerPerLevel: 0
+    magicResistPerLevel: 0
+  weapon: {fileID: 11400000, guid: ba316581ff6f4684cb9bbf9bff65a8d8, type: 2}
+  instinctives: []
+  aiProfile: {fileID: 11400000, guid: 6751073f7ac23cf44a03b1dd3733593b, type: 2}
+  somaticTree: []

@@ -1,0 +1,141 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca236f6dc9d09684eb48fa8148935b0e, type: 3}
+  m_Name: SwampEnvProfile
+  m_EditorClassIdentifier: Assembly-CSharp::EnvironmentProfile
+  sky:
+    zenithColor: {r: 0.20636848, g: 0.10196076, b: 0.69803923, a: 1}
+    horizonColor: {r: 0.43137255, g: 0.4509804, b: 0.34509805, a: 1}
+    nadirColor: {r: 0.06666667, g: 0.08627451, b: 0.03137255, a: 1}
+  snowDrift:
+    enabled: 0
+    color: {r: 0.9, g: 0.95, b: 1, a: 1}
+    riseSpeed: 1.2
+    density: 4
+    particleSize: 0.12
+    driftStrength: 0.6
+    brightness: 2
+    quadHeight: 3
+    surfaceOffset: 0.5
+    affectedTileTypes: 090000000a000000
+  dustMotes:
+    enabled: 1
+    color: {r: 0.3411465, g: 0.2980392, b: 1, a: 1}
+    riseSpeed: 0.4
+    density: 4
+    particleRadius: 0.04
+    pulseSpeed: 0.5
+    brightness: 4
+    quadHeight: 1
+    surfaceOffset: 0.5
+    affectedTileTypes: 08000000
+  heat:
+    enabled: 0
+    distortionStrength: 0.012
+    scrollSpeed: 1.5
+    noiseScale: 1.2
+    quadHeight: 2
+    surfaceOffset: 0.5
+    affectedTileTypes: 05000000
+  snowFall:
+    enabled: 0
+    primaryColor: {r: 0.95, g: 0.97, b: 1, a: 0.9}
+    secondaryColor: {r: 0.8, g: 0.88, b: 1, a: 0.6}
+    fallSpeed: 0.7
+    primaryDensity: 2.5
+    primarySize: 0.15
+    secondaryDensity: 5
+    secondarySize: 0.06
+    driftStrength: 0.35
+    brightness: 1.2
+    leanDirection: {x: 0, y: 0}
+    quadHeight: 5
+    surfaceOffset: 0.5
+    affectedTileTypes: 0a00000009000000
+  rain:
+    enabled: 1
+    primaryColor: {r: 0.2901961, g: 0.36078432, b: 0.20784314, a: 0.85}
+    secondaryColor: {r: 0.37993264, g: 0.5283019, b: 0.20683517, a: 0.5019608}
+    fallSpeed: 1.4
+    primaryDensity: 3.5
+    primarySize: 0.05
+    secondaryDensity: 6
+    secondarySize: 0.025
+    driftStrength: 0.06
+    brightness: 1
+    leanDirection: {x: 0.15, y: 1}
+    quadHeight: 5
+    surfaceOffset: 0.5
+    affectedTileTypes: 0600000007000000
+  groundFog:
+    enabled: 1
+    fogColor: {r: 0.39540672, g: 0.4509804, b: 0.34509805, a: 1}
+    densityMultiplier: 2
+    patchiness: 0.45
+    noiseScale: 0.5
+    windSpeed: 0.8
+    windDir: {x: 1, y: 0}
+    stepCount: 16
+    quadHeight: 0.15
+    surfaceOffset: 0.5
+    affectedTileTypes: 0700000006000000
+  ashFall:
+    enabled: 0
+    ashColor: {r: 0.4, g: 0.38, b: 0.36, a: 1}
+    emberColor: {r: 2, g: 0.6, b: 0.1, a: 1}
+    fallSpeed: 1
+    ashDensity: 4
+    ashSize: 0.08
+    emberDensity: 1.5
+    emberSize: 0.15
+    driftStrength: 0.25
+    pulseSpeed: 2
+    brightness: 1.5
+    quadHeight: 4
+    surfaceOffset: 0.5
+    affectedTileTypes: 0b000000
+  frostBreath:
+    enabled: 1
+    color: {r: 0.8, g: 0.92, b: 1, a: 1}
+    riseSpeed: 0.25
+    density: 2.5
+    wispSize: 0.28
+    swaySpeed: 0.5
+    opacity: 0.7
+    quadHeight: 2.5
+    surfaceOffset: 0.3
+    affectedTileTypes: 09000000
+  lightShafts:
+    enabled: 0
+    color: {r: 1, g: 0.9, b: 0.5, a: 1}
+    density: 1.2
+    shaftRadius: 0.18
+    swaySpeed: 0.25
+    swayAmount: 0.05
+    brightness: 1.5
+    shaftLean: {x: -0.25, y: 0.15}
+    quadHeight: 4.5
+    surfaceOffset: 0
+    affectedTileTypes: 01000000
+  clouds:
+    enabled: 0
+    color: {r: 1, g: 1, b: 1, a: 1}
+    densityMultiplier: 1
+    densityThreshold: 0.3
+    absorption: 1
+    noiseScale: 0.05
+    noiseSpeed: 0.1
+    windDir: {x: 1, y: 0}
+    stepCount: 32
+    minY: 3
+    maxY: 5
+    edgePadding: 1
